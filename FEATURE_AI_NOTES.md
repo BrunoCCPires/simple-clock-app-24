@@ -1,0 +1,1 @@
+Basic clock app implemented with React hooks. Shows current time and date with auto-updates every second. Includes minimal styling with a modern gradient background and glass-morphism effect.
